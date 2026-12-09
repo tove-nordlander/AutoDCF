@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+out/
+.streamlit/
+
+# Bloomberg data are licensed: keep row-level consensus out of the public repository
+data/*Bloomberg*filled*.xlsx
+outputs/consensus_rows.csv

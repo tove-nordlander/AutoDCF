@@ -1,0 +1,86 @@
+{
+ "perfect_foresight_year1": {
+  "n": 3646,
+  "years": [
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "median_abs_logerr_ml": 0.1653410488582954,
+  "median_abs_logerr_naive": 0.2201551412732397,
+  "mean_abs_logerr_ml": 0.2845073024369633,
+  "mean_abs_logerr_naive": 0.3800636517595955,
+  "share_within_20pct_ml": 0.5331870543060888,
+  "share_within_20pct_naive": 0.43472298409215576,
+  "ml_vs_naive": {
+   "share_closer": 0.6335710367526056,
+   "mean_diff": -0.09555634932263214,
+   "ci": [
+    -0.10528192242465677,
+    -0.0852065172666897
+   ],
+   "years_better": 8,
+   "n_years": 8
+  }
+ },
+ "perfect_foresight": {
+  "n": 1255,
+  "years": [
+   2018,
+   2019,
+   2020,
+   2021
+  ],
+  "median_abs_logerr_ml": 0.42338363164684356,
+  "median_abs_logerr_fade": 0.4294151991266474,
+  "median_abs_logerr_nfade": 0.4495282710170901,
+  "mean_abs_logerr_ml": 0.625846673255434,
+  "mean_abs_logerr_fade": 0.6173216600431051,
+  "mean_abs_logerr_nfade": 0.6630002668561584,
+  "share_within_20pct_ml": 0.24621513944223108,
+  "share_within_20pct_fade": 0.2358565737051793,
+  "share_within_20pct_nfade": 0.22231075697211156,
+  "ml_vs_fade": {
+   "share_closer": 0.49482071713147413,
+   "mean_diff": 0.008525013212328991,
+   "ci": [
+    -0.020954531817880637,
+    0.0381969228827246
+   ],
+   "years_better": 1,
+   "n_years": 4
+  },
+  "ml_vs_nfade": {
+   "share_closer": 0.5338645418326693,
+   "mean_diff": -0.03715359360072451,
+   "ci": [
+    -0.07190034212440367,
+    -0.0030293576955432197
+   ],
+   "years_better": 3,
+   "n_years": 4
+  },
+  "bear_bull_value_coverage": {
+   "n": 0,
+   "inside": NaN,
+   "note": "not testable point in time within the sample: no five-year forecast error was public when these forecasts were made"
+  }
+ },
+ "uncertainty": {
+  "n": 532,
+  "median_beta_se": 0.2787032783467054,
+  "wacc_shift_1se": 0.011148131133868217,
+  "median_forecast_range": 0.8923313473090204,
+  "median_beta_1se": 0.19985154669761812,
+  "median_wacc_1pp": 0.1778316881887317,
+  "median_gterm_1pp": 0.011721329298200545,
+  "median_ml_vs_nfade": 0.23047894488706522,
+  "median_ml_vs_fade": 0.20594324163728317,
+  "median_h10_vs_h5": 0.15076917472686235
+ }
+}

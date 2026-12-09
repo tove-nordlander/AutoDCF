@@ -1,0 +1,138 @@
+{
+ "DCF (ML paths)": {
+  "gross": {
+   "ann_return": 0.0026604328853778725,
+   "ann_vol": 0.11148059091484366,
+   "sharpe": 0.023835488562821614,
+   "max_drawdown": -0.25719288197139556,
+   "t_stat": 0.07207379413231622
+  },
+  "net": {
+   "ann_return": -0.01722253852374056,
+   "ann_vol": 0.11191127987488109,
+   "sharpe": -0.15512290087709835,
+   "max_drawdown": -0.35202898056503407,
+   "t_stat": -0.46381845717868664
+  },
+  "avg_monthly_turnover": 0.4110762065803543,
+  "months": 99,
+  "avg_stocks": 434.09090909090907,
+  "avg_delisted_stocks": 0.0,
+  "avg_missing_held_per_month": 0.050505050505050504,
+  "avg_missing_eligible_per_month": 0.06060606060606061,
+  "net_if_missing_minus_100pct": {
+   "ann_return": -0.010729666596129728,
+   "ann_vol": 0.11093844016747449,
+   "sharpe": -0.09719622084549807,
+   "max_drawdown": -0.3229745435649546,
+   "t_stat": -0.2954701989200721
+  },
+  "period": [
+   "2018-09-30",
+   "2026-11-30"
+  ],
+  "sample": "surviving companies only (Yahoo)"
+ },
+ "DCF (last year fading)": {
+  "gross": {
+   "ann_return": -0.04384015278187814,
+   "ann_vol": 0.1204503163917409,
+   "sharpe": -0.37149375664980966,
+   "max_drawdown": -0.5223264841842092,
+   "t_stat": -0.9823135131293081
+  },
+  "net": {
+   "ann_return": -0.06306893700399407,
+   "ann_vol": 0.12067351447321817,
+   "sharpe": -0.5383870708846983,
+   "max_drawdown": -0.5917215163342205,
+   "t_stat": -1.412300220086965
+  },
+  "avg_monthly_turnover": 0.4153974122008182,
+  "months": 99,
+  "avg_stocks": 434.09090909090907,
+  "avg_delisted_stocks": 0.0,
+  "avg_missing_held_per_month": 0.06060606060606061,
+  "avg_missing_eligible_per_month": 0.06060606060606061,
+  "net_if_missing_minus_100pct": {
+   "ann_return": -0.05564421863279356,
+   "ann_vol": 0.11978398518506878,
+   "sharpe": -0.47682449029120744,
+   "max_drawdown": -0.5683992461781715,
+   "t_stat": -1.2672964775763893
+  },
+  "period": [
+   "2018-09-30",
+   "2026-11-30"
+  ],
+  "sample": "surviving companies only (Yahoo)"
+ },
+ "Forecast revision": {
+  "gross": {
+   "ann_return": 0.015809143692276484,
+   "ann_vol": 0.08708444212461026,
+   "sharpe": 0.18023583005450208,
+   "max_drawdown": -0.2609881406970993,
+   "t_stat": 0.555258828087554
+  },
+  "net": {
+   "ann_return": -0.0016696785176570916,
+   "ann_vol": 0.08729965418494282,
+   "sharpe": -0.019140484022459305,
+   "max_drawdown": -0.28761895106161406,
+   "t_stat": -0.05817446007414522
+  },
+  "avg_monthly_turnover": 0.3552939499103519,
+  "months": 99,
+  "avg_stocks": 339.7171717171717,
+  "avg_delisted_stocks": 0.0,
+  "avg_missing_held_per_month": 0.0,
+  "avg_missing_eligible_per_month": 0.0,
+  "net_if_missing_minus_100pct": {
+   "ann_return": -0.0016696785176570916,
+   "ann_vol": 0.08729965418494282,
+   "sharpe": -0.019140484022459305,
+   "max_drawdown": -0.28761895106161406,
+   "t_stat": -0.05817446007414522
+  },
+  "period": [
+   "2018-09-30",
+   "2026-11-30"
+  ],
+  "sample": "surviving companies only (Yahoo)"
+ },
+ "Earnings yield": {
+  "gross": {
+   "ann_return": -0.10592092095916783,
+   "ann_vol": 0.126311768122408,
+   "sharpe": -0.8822643483777458,
+   "max_drawdown": -0.6811780601837399,
+   "t_stat": -2.420992038019896
+  },
+  "net": {
+   "ann_return": -0.12386722707258047,
+   "ann_vol": 0.1266002326490293,
+   "sharpe": -1.0387949709736837,
+   "max_drawdown": -0.729037713352302,
+   "t_stat": -2.824740636711003
+  },
+  "avg_monthly_turnover": 0.4122151796960729,
+  "months": 99,
+  "avg_stocks": 399.7070707070707,
+  "avg_delisted_stocks": 0.0,
+  "avg_missing_held_per_month": 0.050505050505050504,
+  "avg_missing_eligible_per_month": 0.050505050505050504,
+  "net_if_missing_minus_100pct": {
+   "ann_return": -0.12033603222679246,
+   "ann_vol": 0.12755986510375694,
+   "sharpe": -0.9997875666982705,
+   "max_drawdown": -0.7235422567270615,
+   "t_stat": -2.6892847396683752
+  },
+  "period": [
+   "2018-09-30",
+   "2026-11-30"
+  ],
+  "sample": "surviving companies only (Yahoo)"
+ }
+}

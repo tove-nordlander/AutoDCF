@@ -1,0 +1,13 @@
+# exact versions the reported results were produced and tested with (Python 3.13.18): pip install -r requirements-lock.txt
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+scipy==1.18.1
+xgboost==3.4.1
+yfinance==1.8.0
+requests==2.34.2
+openpyxl==3.1.5
+matplotlib==3.11.2
+streamlit==1.68.0
+pytest==9.1.1
+jupyter>=1.0          # only to run AutoDCF_Analysis.ipynb locally (Colab has it)

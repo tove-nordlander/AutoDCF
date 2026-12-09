@@ -1,0 +1,13 @@
+{
+ "feature_set": "+quarterly+macro",
+ "rule": "lowest validation (2014-2017) sum of relative one-year MAE, growth + margin, using only validation outcomes filed before the first holdout forecast (2018-02-28; 2,367 rows)",
+ "validation_score": {
+  "base": 2.0,
+  "+roic": 1.9958002329182403,
+  "+quarterly": 1.9471907434294913,
+  "+quarterly+roic": 1.947294142596839,
+  "+quarterly+macro": 1.9422437089575113
+ },
+ "cutoff": "2018-02-28",
+ "validation_rows": 2367
+}

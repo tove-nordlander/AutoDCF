@@ -1,0 +1,131 @@
+{
+ "n": 5218,
+ "years": [
+  2009,
+  2021
+ ],
+ "median_cagr_1_5": 0.05301738831391245,
+ "median_cagr_3_5": 0.04869878195363131,
+ "results": [
+  {
+   "predictor": "fundamental: reinvestment (incl. acquisitions) x ROIC",
+   "target": "cagr_1_5",
+   "n": 5218,
+   "MAE": 0.09309288140606077,
+   "MedAE": 0.06654666480973932,
+   "spearman": 0.08805348808831161,
+   "slope": 0.05911257082700237,
+   "r2": 0.004769716907656178
+  },
+  {
+   "predictor": "fundamental: reinvestment (incl. acquisitions) x ROIC",
+   "target": "cagr_3_5",
+   "n": 5218,
+   "MAE": 0.10657105013789843,
+   "MedAE": 0.07543479975641337,
+   "spearman": 0.06259431723680012,
+   "slope": 0.038047117134002856,
+   "r2": 0.0011602460725057009
+  },
+  {
+   "predictor": "fundamental: reinvestment (incl. acquisitions) x RONIC",
+   "target": "cagr_1_5",
+   "n": 5218,
+   "MAE": 0.08011976257828088,
+   "MedAE": 0.061395210925141344,
+   "spearman": 0.11301382989398806,
+   "slope": 0.1266090013298999,
+   "r2": 0.01065407534067263
+  },
+  {
+   "predictor": "fundamental: reinvestment (incl. acquisitions) x RONIC",
+   "target": "cagr_3_5",
+   "n": 5218,
+   "MAE": 0.09387266056005694,
+   "MedAE": 0.06936626793670389,
+   "spearman": 0.09046969962013729,
+   "slope": 0.10445765264888683,
+   "r2": 0.004258344657799883
+  },
+  {
+   "predictor": "fundamental: reinvestment (excl. acquisitions) x ROIC",
+   "target": "cagr_1_5",
+   "n": 3542,
+   "MAE": 0.08433379405606932,
+   "MedAE": 0.06362865106209556,
+   "spearman": -0.02300111565999065,
+   "slope": -0.024979114472538314,
+   "r2": 0.00042098517614786856
+  },
+  {
+   "predictor": "fundamental: reinvestment (excl. acquisitions) x ROIC",
+   "target": "cagr_3_5",
+   "n": 3542,
+   "MAE": 0.09443988891433706,
+   "MedAE": 0.06846197870567342,
+   "spearman": 0.011196001179367714,
+   "slope": 0.014172551578678215,
+   "r2": 7.553342155540069e-05
+  },
+  {
+   "predictor": "constant 2.5% (app terminal rate)",
+   "target": "cagr_1_5",
+   "n": 5218,
+   "MAE": 0.06803499584026625,
+   "MedAE": 0.04817702102842569,
+   "spearman": NaN,
+   "slope": NaN,
+   "r2": NaN
+  },
+  {
+   "predictor": "constant 2.5% (app terminal rate)",
+   "target": "cagr_3_5",
+   "n": 5218,
+   "MAE": 0.08150751936204188,
+   "MedAE": 0.055077127737782505,
+   "spearman": NaN,
+   "slope": NaN,
+   "r2": NaN
+  },
+  {
+   "predictor": "last year's growth",
+   "target": "cagr_1_5",
+   "n": 5218,
+   "MAE": 0.11010028171993948,
+   "MedAE": 0.06995218120895397,
+   "spearman": 0.23749361763686577,
+   "slope": 0.11876973867433277,
+   "r2": 0.04209800618046743
+  },
+  {
+   "predictor": "last year's growth",
+   "target": "cagr_3_5",
+   "n": 5218,
+   "MAE": 0.11995407922904133,
+   "MedAE": 0.0773265959974205,
+   "spearman": 0.22865312155892273,
+   "slope": 0.13346743402987496,
+   "r2": 0.031215783151002013
+  },
+  {
+   "predictor": "3-year mean growth",
+   "target": "cagr_1_5",
+   "n": 5218,
+   "MAE": 0.09861365457708218,
+   "MedAE": 0.0630710602092899,
+   "spearman": 0.21744909947708083,
+   "slope": 0.14200421681581243,
+   "r2": 0.04458486174533656
+  },
+  {
+   "predictor": "3-year mean growth",
+   "target": "cagr_3_5",
+   "n": 5218,
+   "MAE": 0.11249115585573541,
+   "MedAE": 0.0723965793301625,
+   "spearman": 0.17950612691450013,
+   "slope": 0.1285713332310696,
+   "r2": 0.021460850264157047
+  }
+ ]
+}

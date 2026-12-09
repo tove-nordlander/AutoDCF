@@ -1,0 +1,138 @@
+{
+ "DCF (ML paths)": {
+  "gross": {
+   "ann_return": -0.0057526866539096,
+   "ann_vol": 0.11686691988760757,
+   "sharpe": -0.04935451752362131,
+   "max_drawdown": -0.30462370093843827,
+   "t_stat": -0.1621117337716056
+  },
+  "net": {
+   "ann_return": -0.025557447545308754,
+   "ann_vol": 0.11746348723443645,
+   "sharpe": -0.2201688799488145,
+   "max_drawdown": -0.4012121634034582,
+   "t_stat": -0.714376644867035
+  },
+  "avg_monthly_turnover": 0.4128090190312667,
+  "months": 101,
+  "avg_stocks": 475.019801980198,
+  "avg_delisted_stocks": 48.68316831683168,
+  "avg_missing_held_per_month": 0.5643564356435643,
+  "avg_missing_eligible_per_month": 1.1782178217821782,
+  "net_if_missing_minus_100pct": {
+   "ann_return": 0.010198071738061643,
+   "ann_vol": 0.11800195428498418,
+   "sharpe": 0.08602156724456375,
+   "max_drawdown": -0.25628744497693245,
+   "t_stat": 0.2792777504087725
+  },
+  "period": [
+   "2018-07-31",
+   "2026-11-30"
+  ],
+  "sample": "listed (Yahoo) + delisted with Bloomberg prices"
+ },
+ "DCF (last year fading)": {
+  "gross": {
+   "ann_return": -0.05256859787510182,
+   "ann_vol": 0.12618246793965915,
+   "sharpe": -0.4269961037066887,
+   "max_drawdown": -0.5545963712467018,
+   "t_stat": -1.191224612261074
+  },
+  "net": {
+   "ann_return": -0.07153170861540892,
+   "ann_vol": 0.12645232364965173,
+   "sharpe": -0.5851217280197586,
+   "max_drawdown": -0.6211283334651281,
+   "t_stat": -1.6200168349306403
+  },
+  "avg_monthly_turnover": 0.41316011998471025,
+  "months": 101,
+  "avg_stocks": 475.019801980198,
+  "avg_delisted_stocks": 48.68316831683168,
+  "avg_missing_held_per_month": 0.5742574257425742,
+  "avg_missing_eligible_per_month": 1.1782178217821782,
+  "net_if_missing_minus_100pct": {
+   "ann_return": -0.029742126479733955,
+   "ann_vol": 0.1292394198328264,
+   "sharpe": -0.2333300525537344,
+   "max_drawdown": -0.47536392408685424,
+   "t_stat": -0.6701213941371357
+  },
+  "period": [
+   "2018-07-31",
+   "2026-11-30"
+  ],
+  "sample": "listed (Yahoo) + delisted with Bloomberg prices"
+ },
+ "Forecast revision": {
+  "gross": {
+   "ann_return": 0.00783165127186658,
+   "ann_vol": 0.083457192188842,
+   "sharpe": 0.09350517507076714,
+   "max_drawdown": -0.26547910171823697,
+   "t_stat": 0.3047131114881129
+  },
+  "net": {
+   "ann_return": -0.009552327382940873,
+   "ann_vol": 0.0840883967504225,
+   "sharpe": -0.11409904694398083,
+   "max_drawdown": -0.2942705665445551,
+   "t_stat": -0.36604698912043687
+  },
+  "avg_monthly_turnover": 0.356084711411477,
+  "months": 101,
+  "avg_stocks": 364.5940594059406,
+  "avg_delisted_stocks": 30.84158415841584,
+  "avg_missing_held_per_month": 0.3564356435643564,
+  "avg_missing_eligible_per_month": 0.7326732673267327,
+  "net_if_missing_minus_100pct": {
+   "ann_return": -0.0016548625006160833,
+   "ann_vol": 0.0860622998698476,
+   "sharpe": -0.01924325761289791,
+   "max_drawdown": -0.2687956048035055,
+   "t_stat": -0.0592806865987442
+  },
+  "period": [
+   "2018-07-31",
+   "2026-11-30"
+  ],
+  "sample": "listed (Yahoo) + delisted with Bloomberg prices"
+ },
+ "Earnings yield": {
+  "gross": {
+   "ann_return": -0.10501483879712314,
+   "ann_vol": 0.13690085218712725,
+   "sharpe": -0.806691999151352,
+   "max_drawdown": -0.6862742551979812,
+   "t_stat": -2.5373812261197664
+  },
+  "net": {
+   "ann_return": -0.12313626142951306,
+   "ann_vol": 0.1372271376006419,
+   "sharpe": -0.9523395801486502,
+   "max_drawdown": -0.7338217354945238,
+   "t_stat": -2.960605601420808
+  },
+  "avg_monthly_turnover": 0.4160940124156536,
+  "months": 101,
+  "avg_stocks": 438.019801980198,
+  "avg_delisted_stocks": 45.46534653465346,
+  "avg_missing_held_per_month": 0.5643564356435643,
+  "avg_missing_eligible_per_month": 1.099009900990099,
+  "net_if_missing_minus_100pct": {
+   "ann_return": -0.10443427381324333,
+   "ann_vol": 0.13967938006024802,
+   "sharpe": -0.7860451291568892,
+   "max_drawdown": -0.6908188620106261,
+   "t_stat": -2.433481242096431
+  },
+  "period": [
+   "2018-07-31",
+   "2026-11-30"
+  ],
+  "sample": "listed (Yahoo) + delisted with Bloomberg prices"
+ }
+}

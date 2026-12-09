@@ -1,0 +1,713 @@
+{
+ "rows_in_file": 5432,
+ "rows_matched": 5427,
+ "with_id": 5098,
+ "with_consensus_g1": 4478,
+ "alignment": {
+  "absolute fiscal year (FY1 = year after the last 10-K)": 5427
+ },
+ "dropped_by_id_check": {
+  "ID failed name check": 36,
+  "delisted: size check failed": 7
+ },
+ "companies_id_check": {
+  "listed today": 570,
+  "name match": 172,
+  "no Bloomberg ID": 90,
+  "different company (ticker reused)": 36,
+  "invalid security": 19,
+  "known rename: Apache = APA Corp (holding": 1,
+  "known rename: LUB Liquidating Trust = Lu": 1,
+  "known rename: Covanta = Reworld (renamed": 1,
+  "known rename: Cedar Fair = Six Flags (me": 1,
+  "known rename: Coterra = Cabot Oil & Gas ": 1,
+  "known rename: KMG Chemicals = CMC Materi": 1,
+  "known rename: Stamps.com = Auctane (rena": 1,
+  "known rename: Beacon Roofing = QXO Build": 1,
+  "known rename: AlerisLife = Five Star Sen": 1,
+  "known rename: Cimarex = Coterra Energy O": 1,
+  "known rename: Quantenna = ON Semiconduct": 1,
+  "known rename: Westmoreland Resource Part": 1,
+  "known rename: 2U, LLC = 2U INC": 1,
+  "known rename: Via Renewables = Spark Ene": 1,
+  "known rename: KLX = Boeing Distribution ": 1
+ },
+ "growth_year1": {
+  "all": {
+   "Repeat last year": {
+    "MAE": 0.17235494341718122,
+    "MedAE": 0.09387446353332204,
+    "bias": 0.013273762101159072
+   },
+   "Machine learning": {
+    "MAE": 0.11729318167899118,
+    "MedAE": 0.06611693404146961,
+    "bias": -0.020860859488927793
+   },
+   "Analyst consensus": {
+    "MAE": 0.0968119428906509,
+    "MedAE": 0.054937971067151564,
+    "bias": -0.011203652244936965
+   },
+   "50/50 ML + consensus": {
+    "MAE": 0.10083071248528781,
+    "MedAE": 0.057082636804822284,
+    "bias": -0.016032255866932375
+   },
+   "Weight from earlier years": {
+    "MAE": 0.09719537380414853,
+    "MedAE": 0.05515084234268429,
+    "bias": -0.012902131409214106
+   },
+   "n": 3952,
+   "companies": 663
+  },
+  "listed_today": {
+   "Repeat last year": {
+    "MAE": 0.1689599664945502,
+    "MedAE": 0.09199401809041055,
+    "bias": 0.010552211823273667
+   },
+   "Machine learning": {
+    "MAE": 0.1150025243799152,
+    "MedAE": 0.06556362839796805,
+    "bias": -0.022653848742960808
+   },
+   "Analyst consensus": {
+    "MAE": 0.09403744695584217,
+    "MedAE": 0.05343714908101106,
+    "bias": -0.012861014893733395
+   },
+   "50/50 ML + consensus": {
+    "MAE": 0.09806492040710296,
+    "MedAE": 0.0555500871425146,
+    "bias": -0.017757431818347106
+   },
+   "Weight from earlier years": {
+    "MAE": 0.09437928320878962,
+    "MedAE": 0.05365339947018152,
+    "bias": -0.01457646430445841
+   },
+   "n": 3508,
+   "companies": 533
+  },
+  "delisted": {
+   "Repeat last year": {
+    "MAE": 0.1991783196437347,
+    "MedAE": 0.10402691885190304,
+    "bias": 0.034776461143551006
+   },
+   "Machine learning": {
+    "MAE": 0.13539143799691583,
+    "MedAE": 0.07637523618525599,
+    "bias": -0.006694629076432669
+   },
+   "Analyst consensus": {
+    "MAE": 0.11873296032152719,
+    "MedAE": 0.06804549367971166,
+    "bias": 0.0018910058000582866
+   },
+   "50/50 ML + consensus": {
+    "MAE": 0.12268296160752298,
+    "MedAE": 0.07066273820671543,
+    "bias": -0.0024018116381871813
+   },
+   "Weight from earlier years": {
+    "MAE": 0.1194450265260383,
+    "MedAE": 0.06872681795756497,
+    "bias": 0.00032660687122962404
+   },
+   "n": 444,
+   "companies": 130
+  },
+  "1-2 analysts": {
+   "Repeat last year": {
+    "MAE": 0.17978500854829865,
+    "MedAE": 0.1049425300209241,
+    "bias": -0.004193961679960112
+   },
+   "Machine learning": {
+    "MAE": 0.13365049113387475,
+    "MedAE": 0.077865062577923,
+    "bias": -0.014015979488119522
+   },
+   "Analyst consensus": {
+    "MAE": 0.1228952643938313,
+    "MedAE": 0.07392755053776723,
+    "bias": 5.769775812114396e-05
+   },
+   "50/50 ML + consensus": {
+    "MAE": 0.12043430746699989,
+    "MedAE": 0.07071504248064031,
+    "bias": -0.006979140864999187
+   },
+   "Weight from earlier years": {
+    "MAE": 0.1216850633819719,
+    "MedAE": 0.07248003716471647,
+    "bias": -0.0039441112185067675
+   },
+   "n": 491,
+   "companies": 183
+  },
+  "3-9 analysts": {
+   "Repeat last year": {
+    "MAE": 0.19154717923816567,
+    "MedAE": 0.11155877606820985,
+    "bias": 0.016525075309604054
+   },
+   "Machine learning": {
+    "MAE": 0.1277931771073753,
+    "MedAE": 0.07620914533405046,
+    "bias": -0.020358319969055724
+   },
+   "Analyst consensus": {
+    "MAE": 0.10648268786501502,
+    "MedAE": 0.06306815517358749,
+    "bias": -0.009541353864220335
+   },
+   "50/50 ML + consensus": {
+    "MAE": 0.11088021888366359,
+    "MedAE": 0.06815665465029333,
+    "bias": -0.014949836916638034
+   },
+   "Weight from earlier years": {
+    "MAE": 0.10689500744998663,
+    "MedAE": 0.06559803095362532,
+    "bias": -0.01116971490704643
+   },
+   "n": 1660,
+   "companies": 414
+  },
+  "10+ analysts": {
+   "Repeat last year": {
+    "MAE": 0.15263963334377043,
+    "MedAE": 0.07717684878428621,
+    "bias": 0.015039154910992983
+   },
+   "Machine learning": {
+    "MAE": 0.10315579614125357,
+    "MedAE": 0.0555365835665491,
+    "bias": -0.02319014970735337
+   },
+   "Analyst consensus": {
+    "MAE": 0.08078731906194127,
+    "MedAE": 0.0438105905527017,
+    "bias": -0.015805949948152473
+   },
+   "50/50 ML + consensus": {
+    "MAE": 0.08622352439127094,
+    "MedAE": 0.04593251334513279,
+    "bias": -0.019498049827752925
+   },
+   "Weight from earlier years": {
+    "MAE": 0.08157858899859462,
+    "MedAE": 0.04338412277029352,
+    "bias": -0.016941109369922405
+   },
+   "n": 1801,
+   "companies": 353
+  },
+  "revenue 0.1-2bn": {
+   "Repeat last year": {
+    "MAE": 0.19531875332669274,
+    "MedAE": 0.11192469968194779,
+    "bias": -0.001738135140592782
+   },
+   "Machine learning": {
+    "MAE": 0.13783851693289625,
+    "MedAE": 0.08110634101061495,
+    "bias": -0.030888055088360542
+   },
+   "Analyst consensus": {
+    "MAE": 0.11532151443648517,
+    "MedAE": 0.06481058319600769,
+    "bias": -0.013813214098551912
+   },
+   "50/50 ML + consensus": {
+    "MAE": 0.11950341541764596,
+    "MedAE": 0.07159626348656267,
+    "bias": -0.022350634593456223
+   },
+   "Weight from earlier years": {
+    "MAE": 0.11596102489166868,
+    "MedAE": 0.06544782027831011,
+    "bias": -0.01698767730208636
+   },
+   "n": 1840,
+   "companies": 386
+  },
+  "revenue 2-10bn": {
+   "Repeat last year": {
+    "MAE": 0.1661107028149435,
+    "MedAE": 0.0919638916855802,
+    "bias": 0.022987574528596427
+   },
+   "Machine learning": {
+    "MAE": 0.11020425072779104,
+    "MedAE": 0.06428814362978472,
+    "bias": -0.01569374580379693
+   },
+   "Analyst consensus": {
+    "MAE": 0.08820091466432613,
+    "MedAE": 0.054307287723297154,
+    "bias": -0.006169521900405265
+   },
+   "50/50 ML + consensus": {
+    "MAE": 0.09337037095932571,
+    "MedAE": 0.05317155966095436,
+    "bias": -0.010931633852101098
+   },
+   "Weight from earlier years": {
+    "MAE": 0.08851179274649765,
+    "MedAE": 0.05322654436354755,
+    "bias": -0.007645939624940701
+   },
+   "n": 1354,
+   "companies": 292
+  },
+  "revenue >10bn": {
+   "Repeat last year": {
+    "MAE": 0.1277656182746069,
+    "MedAE": 0.06660870177574024,
+    "bias": 0.03236266566062246
+   },
+   "Machine learning": {
+    "MAE": 0.0800834133950066,
+    "MedAE": 0.0479889647192982,
+    "bias": -0.005750347650815527
+   },
+   "Analyst consensus": {
+    "MAE": 0.06726276159000273,
+    "MedAE": 0.03748611417320535,
+    "bias": -0.013861460524415092
+   },
+   "50/50 ML + consensus": {
+    "MAE": 0.06883009115364362,
+    "MedAE": 0.040412483241666894,
+    "bias": -0.00980590408761531
+   },
+   "Weight from earlier years": {
+    "MAE": 0.06715417426723841,
+    "MedAE": 0.038524213973543664,
+    "bias": -0.012373739896049509
+   },
+   "n": 758,
+   "companies": 138
+  }
+ },
+ "tests_growth_year1": {
+  "Machine learning vs Analyst consensus": {
+   "mean_diff": 0.020481238788340288,
+   "year_t": 3.2543451513571675,
+   "year_p": 0.013973118686116878,
+   "years": 8,
+   "year_share_better": 0.0,
+   "ci_lo": 0.01638231290570504,
+   "ci_hi": 0.024777466937945344,
+   "n": 3952
+  },
+  "Analyst consensus vs Repeat last year": {
+   "mean_diff": -0.07554300052653032,
+   "year_t": -5.2334736196452125,
+   "year_p": 0.001207847571751689,
+   "years": 8,
+   "year_share_better": 1.0,
+   "ci_lo": -0.08324815702796493,
+   "ci_hi": -0.06805235199019176,
+   "n": 3952
+  },
+  "50/50 ML + consensus vs Analyst consensus": {
+   "mean_diff": 0.004018769594636915,
+   "year_t": 1.2298890174409893,
+   "year_p": 0.25846626511740045,
+   "years": 8,
+   "year_share_better": 0.25,
+   "ci_lo": 0.0018408560086170735,
+   "ci_hi": 0.006177378531447863,
+   "n": 3952
+  },
+  "Weight from earlier years vs Analyst consensus": {
+   "mean_diff": 0.00038343091349761477,
+   "year_t": 0.2456308646395238,
+   "year_p": 0.813014229372683,
+   "years": 8,
+   "year_share_better": 0.75,
+   "ci_lo": -0.0006062066461130134,
+   "ci_hi": 0.0013207542288281038,
+   "n": 3952
+  }
+ },
+ "learned_weights_on_ml": {
+  "2018": 0.5,
+  "2019": 0.21290035587188613,
+  "2020": 0.19747191011235957,
+  "2021": 0.21636690647482013,
+  "2022": 0.0176678445229682,
+  "2023": 0.049449541284403674,
+  "2024": 0.09228515625,
+  "2025": 0.1
+ },
+ "coverage": {
+  "holdout_rows": 4682,
+  "with_consensus": 3952,
+  "share_listed": 0.9166448915599686,
+  "share_delisted": 0.519298245614035
+ },
+ "rows_without_consensus": {
+  "n": 730,
+  "MAE_ml": 0.16773730052777056,
+  "MAE_naive": 0.22714795833496196
+ },
+ "growth_year2": {
+  "n": 3231,
+  "Machine learning": 0.13933168272029314,
+  "Analyst consensus": 0.13790854047199502,
+  "Year-1 ML fading": 0.14860860432884798,
+  "Last year fading": 0.19600632097752893,
+  "test_ml_vs_consensus": {
+   "mean_diff": 0.0014231422482981146,
+   "year_t": 1.0849314885344097,
+   "year_p": 0.3196089525636337,
+   "years": 7,
+   "year_share_better": 0.5714285714285714,
+   "ci_lo": -0.002647965931945985,
+   "ci_hi": 0.0049215008547491106,
+   "n": 3231
+  }
+ },
+ "revenue_two_years_cumulative": {
+  "n": 3231,
+  "Repeat last year": 0.3226832186836526,
+  "Machine learning": 0.18476377205487157,
+  "Analyst consensus": 0.1630545662265171,
+  "years_consensus_better": "7/7"
+ },
+ "margin_year1_indicative": {
+  "n": 3309,
+  "Machine learning": 0.07218562508693187,
+  "Analyst consensus (often adjusted EBIT)": 0.0844753710882208,
+  "Repeat last year": 0.078181781473955,
+  "test_ml_vs_consensus": {
+   "mean_diff": -0.012289746001288935,
+   "year_t": -4.6018760628774436,
+   "year_p": 0.0024786723093773015,
+   "years": 8,
+   "year_share_better": 0.875,
+   "ci_lo": -0.016335298240721174,
+   "ci_hi": -0.008182342091501345,
+   "n": 3309
+  }
+ },
+ "cumulative_revenue_by_horizon": {
+  "1": {
+   "n": 3953,
+   "companies": 663,
+   "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "Machine learning": 0.10903220892489007,
+   "Analyst consensus": 0.0906851377732262,
+   "Year-1 ML, fading": 0.10903220892489007,
+   "Last year, fading": 0.1578212777008669,
+   "Hybrid: consensus yrs 1-2, then ML": 0.0906851377732262,
+   "Machine learning (median)": 0.0634161453263128,
+   "Analyst consensus (median)": 0.05108888029394684,
+   "Hybrid: consensus yrs 1-2, then ML (median)": 0.05108888029394684,
+   "test_ml_vs_consensus": {
+    "mean_diff": 0.01834707115166386,
+    "year_t": 3.431174469373653,
+    "year_p": 0.010967714487150502,
+    "years": 8,
+    "year_share_better": 0.0,
+    "ci_lo": 0.013972071596593055,
+    "ci_hi": 0.022754088585262087,
+    "n": 3953
+   },
+   "test_hybrid_vs_consensus": {
+    "mean_diff": 0.0,
+    "year_t": NaN,
+    "year_p": NaN,
+    "years": 8,
+    "year_share_better": 0.0,
+    "ci_lo": 0.0,
+    "ci_hi": 0.0,
+    "n": 3953
+   }
+  },
+  "2": {
+   "n": 3228,
+   "companies": 624,
+   "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "Machine learning": 0.1842815440512911,
+   "Analyst consensus": 0.16230106999055802,
+   "Year-1 ML, fading": 0.19139918847300813,
+   "Last year, fading": 0.2971778804065539,
+   "Hybrid: consensus yrs 1-2, then ML": 0.16230106999055802,
+   "Machine learning (median)": 0.11887397186524275,
+   "Analyst consensus (median)": 0.10322650129766399,
+   "Hybrid: consensus yrs 1-2, then ML (median)": 0.10322650129766399,
+   "test_ml_vs_consensus": {
+    "mean_diff": 0.021980474060733127,
+    "year_t": 4.844677413721471,
+    "year_p": 0.0028671175875115127,
+    "years": 7,
+    "year_share_better": 0.0,
+    "ci_lo": 0.016205903610495943,
+    "ci_hi": 0.027808156225547092,
+    "n": 3228
+   },
+   "test_hybrid_vs_consensus": {
+    "mean_diff": 0.0,
+    "year_t": NaN,
+    "year_p": NaN,
+    "years": 7,
+    "year_share_better": 0.0,
+    "ci_lo": 0.0,
+    "ci_hi": 0.0,
+    "n": 3228
+   }
+  },
+  "3": {
+   "n": 2008,
+   "companies": 514,
+   "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "Machine learning": 0.22543991593851587,
+   "Analyst consensus": 0.19342181534280173,
+   "Year-1 ML, fading": 0.2359178365470135,
+   "Last year, fading": 0.3729906429127627,
+   "Hybrid: consensus yrs 1-2, then ML": 0.20350470326291795,
+   "Machine learning (median)": 0.15251186720892684,
+   "Analyst consensus (median)": 0.1278115582918709,
+   "Hybrid: consensus yrs 1-2, then ML (median)": 0.14119876702886178,
+   "test_ml_vs_consensus": {
+    "mean_diff": 0.032018100595714145,
+    "year_t": 2.767356386249485,
+    "year_p": 0.03948880061613697,
+    "years": 6,
+    "year_share_better": 0.0,
+    "ci_lo": 0.02367708929406049,
+    "ci_hi": 0.04062084905194233,
+    "n": 2008
+   },
+   "test_hybrid_vs_consensus": {
+    "mean_diff": 0.010082887920116228,
+    "year_t": 2.72732096670382,
+    "year_p": 0.04141216295766897,
+    "years": 6,
+    "year_share_better": 0.0,
+    "ci_lo": 0.006734727217301119,
+    "ci_hi": 0.013324007538880134,
+    "n": 2008
+   },
+   "single_year_growth": {
+    "n": 2008,
+    "Machine learning": 0.14558115895323132,
+    "Analyst consensus": 0.14087758544771112,
+    "test": {
+     "mean_diff": 0.004703573505520195,
+     "year_t": 0.964007837883427,
+     "year_p": 0.37931663284735373,
+     "years": 6,
+     "year_share_better": 0.5,
+     "ci_lo": 0.001137891193772443,
+     "ci_hi": 0.008368273132797244,
+     "n": 2008
+    }
+   }
+  },
+  "4": {
+   "n": 1128,
+   "companies": 405,
+   "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "Machine learning": 0.25174844071818414,
+   "Analyst consensus": 0.22092291460003083,
+   "Year-1 ML, fading": 0.27269680873085644,
+   "Last year, fading": 0.41288679842922504,
+   "Hybrid: consensus yrs 1-2, then ML": 0.22738618128782334,
+   "Machine learning (median)": 0.17041396142463278,
+   "Analyst consensus (median)": 0.13786037257457123,
+   "Hybrid: consensus yrs 1-2, then ML (median)": 0.1604605514534597,
+   "test_ml_vs_consensus": {
+    "mean_diff": 0.03082552611815335,
+    "year_t": 1.038173300467446,
+    "year_p": 0.3578233641470702,
+    "years": 5,
+    "year_share_better": 0.2,
+    "ci_lo": 0.01824259747056205,
+    "ci_hi": 0.04423898333101954,
+    "n": 1128
+   },
+   "test_hybrid_vs_consensus": {
+    "mean_diff": 0.006463266687792515,
+    "year_t": 0.09472152265825784,
+    "year_p": 0.9290913362135198,
+    "years": 5,
+    "year_share_better": 0.4,
+    "ci_lo": -0.001615629824704042,
+    "ci_hi": 0.014532465347566085,
+    "n": 1128
+   },
+   "single_year_growth": {
+    "n": 1128,
+    "Machine learning": 0.12140505134012604,
+    "Analyst consensus": 0.1314978158324258,
+    "test": {
+     "mean_diff": -0.010092764492299783,
+     "year_t": -1.5615439096645596,
+     "year_p": 0.19342192347180787,
+     "years": 5,
+     "year_share_better": 0.8,
+     "ci_lo": -0.01536611954115248,
+     "ci_hi": -0.004642349748258737,
+     "n": 1128
+    }
+   }
+  },
+  "5": {
+   "n": 613,
+   "companies": 309,
+   "years": [
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "Machine learning": 0.26527588783597467,
+   "Analyst consensus": 0.23975123536739162,
+   "Year-1 ML, fading": 0.2941241780965977,
+   "Last year, fading": 0.381139190219154,
+   "Hybrid: consensus yrs 1-2, then ML": 0.24163940681427354,
+   "Machine learning (median)": 0.19161309334983934,
+   "Analyst consensus (median)": 0.1586778149553884,
+   "Hybrid: consensus yrs 1-2, then ML (median)": 0.1623763338640449,
+   "test_ml_vs_consensus": {
+    "mean_diff": 0.02552465246858305,
+    "year_t": 1.743417379939003,
+    "year_p": 0.17961485582933145,
+    "years": 4,
+    "year_share_better": 0.25,
+    "ci_lo": 0.006802784276145461,
+    "ci_hi": 0.044134635937010856,
+    "n": 613
+   },
+   "test_hybrid_vs_consensus": {
+    "mean_diff": 0.0018881714468819155,
+    "year_t": -0.29586492677009857,
+    "year_p": 0.7866308056637832,
+    "years": 4,
+    "year_share_better": 0.5,
+    "ci_lo": -0.011822848429601277,
+    "ci_hi": 0.015583943982861215,
+    "n": 613
+   },
+   "single_year_growth": {
+    "n": 613,
+    "Machine learning": 0.09436773485262538,
+    "Analyst consensus": 0.10226063731391516,
+    "test": {
+     "mean_diff": -0.007892902461289769,
+     "year_t": -3.168184186059741,
+     "year_p": 0.050551302839338744,
+     "years": 4,
+     "year_share_better": 1.0,
+     "ci_lo": -0.01357586391426767,
+     "ci_hi": -0.0024812380146669024,
+     "n": 613
+    }
+   }
+  }
+ },
+ "cumulative_fixed_sample": {
+  "rows with consensus to year 3": {
+   "n": 2008,
+   "companies": 514,
+   "1": {
+    "Machine learning": 0.1185953112949908,
+    "Analyst consensus": 0.09679722152318673,
+    "Hybrid: consensus yrs 1-2, then ML": 0.09679722152318673,
+    "Last year, fading": 0.17263985721830535
+   },
+   "2": {
+    "Machine learning": 0.19204977405609236,
+    "Analyst consensus": 0.16650525696789117,
+    "Hybrid: consensus yrs 1-2, then ML": 0.16650525696789117,
+    "Last year, fading": 0.30844929878230243
+   },
+   "3": {
+    "Machine learning": 0.22543991593851587,
+    "Analyst consensus": 0.19342181534280173,
+    "Hybrid: consensus yrs 1-2, then ML": 0.20350470326291795,
+    "Last year, fading": 0.3729906429127627
+   }
+  },
+  "rows with consensus to year 5": {
+   "n": 613,
+   "companies": 309,
+   "1": {
+    "Machine learning": 0.11549521505513684,
+    "Analyst consensus": 0.09242271564228162,
+    "Hybrid: consensus yrs 1-2, then ML": 0.09242271564228162,
+    "Last year, fading": 0.1611281328360268
+   },
+   "2": {
+    "Machine learning": 0.19829981247567777,
+    "Analyst consensus": 0.1744502226236853,
+    "Hybrid: consensus yrs 1-2, then ML": 0.1744502226236853,
+    "Last year, fading": 0.29012791666995785
+   },
+   "3": {
+    "Machine learning": 0.2277882878336148,
+    "Analyst consensus": 0.19464862683062145,
+    "Hybrid: consensus yrs 1-2, then ML": 0.20710323326339727,
+    "Last year, fading": 0.3392111941661139
+   },
+   "4": {
+    "Machine learning": 0.2425103445583395,
+    "Analyst consensus": 0.20615970986577578,
+    "Hybrid: consensus yrs 1-2, then ML": 0.2225713406343632,
+    "Last year, fading": 0.35614395127098075
+   },
+   "5": {
+    "Machine learning": 0.26527588783597467,
+    "Analyst consensus": 0.23975123536739162,
+    "Hybrid: consensus yrs 1-2, then ML": 0.24163940681427354,
+    "Last year, fading": 0.381139190219154
+   }
+  }
+ },
+ "coverage_long": {
+  "FY3 consensus": 2530,
+  "FY4": 1901,
+  "FY5": 1551,
+  "median_estimates_FY3": 3.0,
+  "median_estimates_FY5": 1.0
+ }
+}
