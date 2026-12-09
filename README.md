@@ -4,6 +4,8 @@
 
 Capstone project, *AI for Finance* (MiF AG-2), IE University. Project type A: free application (industry focus).
 
+Author: Tove Rosenmüller Nordlander · Repository: https://github.com/tove-nordlander/AutoDCF
+
 AutoDCF reads annual (10-K) and quarterly (10-Q) filings from SEC EDGAR, forecasts revenue growth and EBIT margin **one to five years ahead** with machine learning, and feeds the forecasts into an FCFF DCF (5 or 10 years, mid-year discounting, company-specific terminal value, full equity bridge) with Bear / Base / Bull ranges. It adds a reverse DCF, an implied exit multiple, peer multiples with a football field, a rule-based method selector and an Excel model whose cells are live formulas. A web app explains every assumption in plain English.
 
 > **Educational tool, not investment advice.** Valuations are estimates from simple models and historical data. They are not predictions or price targets, and investing involves risk.
@@ -18,9 +20,9 @@ This repository is the complete public package: code, tests, the notebook, the p
 cd AutoDCF                      # the unzipped folder
 git init && git add . && git commit -m "AutoDCF capstone"
 git branch -M main
-git remote add origin https://github.com/<your-user>/AutoDCF.git   # create the empty repository on github.com first
+git remote add origin https://github.com/tove-nordlander/AutoDCF.git
 git push -u origin main
-git clone https://github.com/<your-user>/AutoDCF.git ../AutoDCF-check && cd ../AutoDCF-check && pip install -r requirements.txt && pytest -q   # check the published version
+git clone https://github.com/tove-nordlander/AutoDCF.git ../AutoDCF-check && cd ../AutoDCF-check && pip install -r requirements.txt && pytest -q   # check the published version
 ```
 
 `.gitignore` already excludes the licensed Bloomberg files.
